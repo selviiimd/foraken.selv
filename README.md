@@ -1,0 +1,2 @@
+# foraken.selv
+semangat ya
